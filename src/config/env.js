@@ -7,7 +7,9 @@ const config = {
   jwtSecret:
     process.env.JWT_SECRET ||
     "lifepulse_jwt_super_secret_2026_blood_donation_secure_key",
-  clientUrl: process.env.CLIENT_URL || "http://localhost:3000",
+  clientUrl:
+    process.env.CLIENT_URL ||
+    "https://lifepulse-blood-donation-client.vercel.app",
   stripeSecretKey: process.env.STRIPE_SECRET_KEY || "",
   sslczStoreId: process.env.SSLCZ_STORE_ID || "",
   sslczStorePasswd: process.env.SSLCZ_STORE_PASSWD || "",

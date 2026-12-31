@@ -2,6 +2,10 @@
 
 A modular Express.js + MongoDB Atlas REST API powering the **LifePulse Blood Donation Platform** (Assignment-10_CAT_0002).
 
+## Live Deployment
+- **Server Live API:** https://lifepulse-blood-donation-server.vercel.app
+- **Client Live App:** https://lifepulse-blood-donation-client.vercel.app
+
 ## Purpose
 Provides secure, role-based backend services for blood donor registration sync, blood donation request lifecycle management, donor search, organization funding (Stripe & SSLCommerz), analytics aggregations, contact inquiries, and an AI-powered blood donation chatbot.
 
